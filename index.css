@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container-wrap{
+    background-color: blue;
+    width: 100%;
+    height: 971px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: white;
+    width: 500px;
+    height: 450px;
+}
+form{
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.input-wrap input{
+    padding: 8px 15px;
+    border: 1px solid blue;
+    width: 75%;
+    border-radius: 8px;
+}
+.button-wrap button{
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    width: 60px;
+    display: flex;
+    margin-left: 380px;
+    margin-top: -33px;
+    margin-bottom: 50px;
+}
+
+.input2 input{
+    width: 400px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    background-color: aquamarine;
+    margin-top: 15px;
+}

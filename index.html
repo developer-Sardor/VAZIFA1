@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vazifa2</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container-wrap">
+        <div class="container">
+            <form id="todolist">
+                <div class="input-wrap">
+                    <input type="text" id="taskInput" placeholder="1hour">
+                </div>
+                <div class="button-wrap">
+                    <button type="submit">Add</button>
+                </div>
+                <div class="input2">
+                    <div class="deletebutton">
+
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        let todolist = document.getElementById("todolist")
+        let taskInput = document.getElementById("taskInput")
+        let taskList = document.getElementById("taskList")
+        let input2 = document.querySelector(".input2")
+        let deletebutton = document.querySelector(".deletebutton")
+
+
+        todolist.addEventListener("submit", (event)=>{
+            event.preventDefault()
+            taskText = taskInput.value.trim;
+
+            if(taskText === "")return;
+            let input = document.createElement("input")
+            input.textContent = taskText
+        
+            deletebutton.appendChild(input)
+            taskInput.value = ""
+        })
+    </script>
+</body>
+</html>
